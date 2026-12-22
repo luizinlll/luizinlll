@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="maclok">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0c11"/><stop offset="0.5" stop-color="#11131d"/><stop offset="1" stop-color="#1a1220"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <g stroke="#232a3a" stroke-width="1" opacity="0.5">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200"/>
+  </g>
+  <!-- terminal prompt motif -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="80" y="104" font-size="52" font-weight="700" fill="#f8fafc">maclok<tspan fill="url(#acc)">_</tspan></text>
+    <text x="82" y="146" font-size="20" font-weight="600" fill="#9aa5b0">segurança ofensiva mobile · engenharia reversa</text>
+    <g font-size="14" fill="#6b7280" transform="translate(82,180)">
+      <text x="0" y="0"><tspan fill="#22d3ee">$</tspan> whoami &amp;&amp; cat ~/.interesses</text>
+      <text x="0" y="24" fill="#8b94a3">android · frida · ghidra · apktool · pwntools · python · exploit-dev</text>
+    </g>
+  </g>
+  <!-- accent brackets -->
+  <g stroke="url(#acc)" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M1040 70 h40 v100 h-40"/>
+    <path d="M1150 70 h-40 v100 h40"/>
+  </g>
+</svg>
